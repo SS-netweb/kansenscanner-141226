@@ -1,5 +1,7 @@
 # AI Kansenscanner, MVP 1.0
 
+![AI Kansenscanner Hero Screenshot](./screenshot-hero.png)
+
 Een korte intake voor webshopeigenaren. In ongeveer negen minuten krijg je drie onderbouwde AI-kansen en één advies, met een route LEARN, BUILD of ADAPT. Gemaakt voor ADAPT BY AI.
 
 De scanner draait volledig in de browser. Er is geen server, geen database en er worden geen gegevens verstuurd.
